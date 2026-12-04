@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.digao04.twa",
+        "sha256_cert_fingerprints": ["5C:5B:8A:C3:BF:A5:0C:F7:B3:2D:6B:F3:4C:AF:41:66:FF:29:3C:B0:F2:59:CA:F6:C1:F8:84:62:EB:DF:00:AD"]
+      }
+    }]
